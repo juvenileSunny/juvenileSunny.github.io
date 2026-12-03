@@ -1,7 +1,7 @@
 /* Video Speaker Studio public trial guide. Runs entirely in the browser. */
 (() => {
   "use strict";
-  const known = ["diarization", "rename", "merge", "compare", "export", "subtitles"];
+  const known = ["diarization", "rename", "merge", "compare", "export", "subtitles", "split", "metadata"];
   const params = new URLSearchParams(window.location.search);
   const asked = (params.get("focus") || "").split(",").filter(f => known.includes(f));
   const focus = new Set(asked);
@@ -71,6 +71,7 @@
   vram.addEventListener("change", refreshAdvice);
   refreshAdvice();
 
+  if (!shareUrl || !status || !document.getElementById("copyUrl") || !document.getElementById("copyInvite") || !document.getElementById("copyFeedback")) return;
   function selectedFeatures() {
     return featureChecks.filter(el => el.checked).map(el => el.value);
   }

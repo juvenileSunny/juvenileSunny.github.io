@@ -20,10 +20,7 @@
       category: "AI & Tools",
       type: "Open-source application · 2026",
       description:
-        "Local video transcription and subtitle creation with automatic " +
-        "speaker detection, editable speaker names, dialogue merging, " +
-        "selectable time ranges, and flexible video-time and Unix " +
-        "timestamp exports.",
+      "Local video transcription and subtitle creation for communication research. Review and correct speaker labels, split dialogue at individual words using audio-aligned timestamps, merge fragments, and export selected ranges. Embedded video metadata can help establish recording start time for Unix timestamp exports.",
       technologies: [
         "Python",
         "Flask",

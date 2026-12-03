@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Try Video Speaker Studio: guided local setup, speaker labeling, dialogue merging, Whisper model comparison, and subtitle exports.">
+  <meta name="description" content="Try Video Speaker Studio: local transcription, audio-aligned dialogue splitting, speaker editing, metadata-assisted timestamps and subtitle exports.">
   <meta name="theme-color" content="#f5f4ef">
   <title>Try Video Speaker Studio | MJM Sunny</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
@@ -24,7 +24,7 @@
     <section class="trial-hero" aria-labelledby="page-title">
       <p class="trial-kicker">PROJECT LAB / HANDS-ON TESTING</p>
       <h1 id="page-title">Try <em>Video Speaker Studio.</em></h1>
-      <p class="trial-lede">Transcribe a video, detect speakers, correct their names, join fragmented dialogue, and export subtitles. Follow all the tests or share a link that highlights particular features.</p>
+      <p class="trial-lede">Transcribe a recording, review and rename speakers, split dialogue at a word, merge fragments, and export subtitles or research data. Version 0.2.0 also supports metadata-assisted recording timestamps.</p>
       <div class="trial-actions">
         <a class="trial-primary" id="download-app" href="https://github.com/juvenileSunny/video-speaker-studio/releases/latest" target="_blank" rel="noopener noreferrer">Get the latest release ↗</a>
         <a class="trial-secondary" href="https://github.com/juvenileSunny/video-speaker-studio" target="_blank" rel="noopener noreferrer">View GitHub README ↗</a>
@@ -44,7 +44,7 @@
 
     <section class="trial-section" id="feature-tests" aria-labelledby="test-title">
       <div class="trial-heading"><span>02 / HANDS-ON TESTS</span><h2 id="test-title">What to try</h2></div>
-      <p class="trial-muted">When opened from a focused invitation, only the requested tests appear initially. Check a task after completing it. You can also choose the features to include in a new link.</p>
+      <p class="trial-muted">When opened from a focused invitation, only the requested tests appear initially. Check a task after completing it. </p>
       <div id="test-list" class="trial-test-list">
         <article class="trial-test" data-feature="diarization"><div class="trial-test-top"><label><input type="checkbox" class="trial-done"> <strong>Automatic speaker detection</strong></label><span>01</span></div><p>Transcribe a clip with two speakers. Confirm that the transcript identifies separate voices as <code>Speaker 1</code> and <code>Speaker 2</code>. Listen for any speaker switches or misattributed lines.</p></article>
         <article class="trial-test" data-feature="rename"><div class="trial-test-top"><label><input type="checkbox" class="trial-done"> <strong>Rename speakers</strong></label><span>02</span></div><p>In the <strong>Speakers</strong> panel, change <code>Speaker 1</code> to <code>Alex</code> and <code>Speaker 2</code> to <code>Jordan</code> (or any labels). Verify that their names update in the transcript and export. If one line is assigned incorrectly, fix it using that line's speaker selector.</p></article>
@@ -52,6 +52,14 @@
         <article class="trial-test" data-feature="compare"><div class="trial-test-top"><label><input type="checkbox" class="trial-done"> <strong>Compare Whisper model sizes</strong></label><span>04</span></div><p>Transcribe the <strong>same short clip</strong> using <code>small</code> and <code>medium</code>. On a capable computer, also try <code>large-v3</code>. Note processing time, words corrected, and whether the model ran on GPU or CPU. <strong>Export each run first</strong> or re-upload the clip as a separate project to preserve comparisons.</p></article>
         <article class="trial-test" data-feature="export"><div class="trial-test-top"><label><input type="checkbox" class="trial-done"> <strong>Export video and Unix timestamps</strong></label><span>05</span></div><p>Export <strong>CSV or JSON</strong> with both <strong>Video time</strong> and <strong>Unix milliseconds</strong> selected. Unix time requires the real recording start time with a timezone; don't substitute the file modification date. Also export just a selected time range.</p></article>
         <article class="trial-test" data-feature="subtitles"><div class="trial-test-top"><label><input type="checkbox" class="trial-done"> <strong>Create subtitles</strong></label><span>06</span></div><p>Export <code>.srt</code> and <code>.vtt</code>, then try an MP4 with selectable or burned-in subtitles. Check whether captions follow video playback. Subtitles always use video-relative time, not Unix milliseconds.</p></article>
+      <article class="trial-test" data-feature="split">
+        <div class="trial-test-top"><label><input type="checkbox" class="trial-done"> <strong>Split dialogue at a word</strong></label><span>07</span></div>
+        <p>Click a word within a transcript line and choose the split option. Check both new lines against the original audio. Use the video playhead to correct the boundary if needed.</p>
+      </article>
+      <article class="trial-test" data-feature="metadata">
+        <div class="trial-test-top"><label><input type="checkbox" class="trial-done"> <strong>Use embedded video metadata</strong></label><span>08</span></div>
+        <p>Expand the Video metadata panel above the recording start fields. Select a timestamp candidate, inspect its source, and click Use video metadata. Check both editable timestamp fields and verify the actual recording start. If no reliable time is available, use video-relative time.</p>
+      </article>
       </div>
       <p id="testProgress" class="trial-muted" aria-live="polite">Complete the checklist as you test the app.</p>
       <button type="button" id="showAllTests" class="trial-text-button" hidden>Show all available tests</button>
