@@ -20,7 +20,7 @@
       category: "AI & Tools",
       type: "Open-source application · 2026",
       description:
-      "Local video transcription and subtitle creation for communication research. Review and correct speaker labels, split dialogue at individual words using audio-aligned timestamps, merge fragments, and export selected ranges. Embedded video metadata can help establish recording start time for Unix timestamp exports.",
+      "Local video transcription and subtitle creation for communication research. Review and correct speaker labels, split dialogue at individual words using audio-aligned timestamps, merge fragments, and export selected ranges. Embedded video metadata can help establish recording start time for Unix timestamp exports. Available through the standard Windows installation or a prebuilt Docker CPU edition.",
       technologies: [
         "Python",
         "Flask",
@@ -36,8 +36,11 @@
         {
           label: "View GitHub",
           url: "https://github.com/juvenileSunny/video-speaker-studio"
-        }
-      ]
+        },
+      { label: "Docker launcher", url: "https://juvenilesunny.github.io/video-speaker-studio/docker-launcher.zip" },
+      { label: "User guide", url: "https://juvenilesunny.github.io/video-speaker-studio/user-guide.html" },
+      { label: "PDF guide", url: "https://juvenilesunny.github.io/video-speaker-studio/user-guide.pdf" }
+    ]
     },
     {
       title: "Library Management System",
