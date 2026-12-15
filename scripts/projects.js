@@ -20,7 +20,7 @@
       category: "AI & Tools",
       type: "Open-source application · 2026",
       description:
-      "Local video transcription and subtitle creation for communication research. Review and correct speaker labels, split dialogue at individual words using audio-aligned timestamps, merge fragments, and export selected ranges. Embedded video metadata can help establish recording start time for Unix timestamp exports. Available through the standard Windows installation or a prebuilt Docker CPU edition for Windows, macOS and Linux (Apple Silicon emulation is experimental).",
+      "Local video transcription and subtitle creation for communication research. Review and correct speaker labels, split dialogue at individual words using audio-aligned timestamps, merge fragments, and export selected ranges. Embedded video metadata can help establish recording start time for Unix timestamp exports. Available through the standard Windows installation or a prebuilt AMD64/ARM64 Docker CPU edition for Windows, macOS and Linux. Native Apple Silicon testing is pending.",
       technologies: [
         "Python",
         "Flask",
